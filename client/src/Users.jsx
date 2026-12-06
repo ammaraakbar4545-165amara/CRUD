@@ -7,7 +7,7 @@ import { Link } from "react-router-dom";
 function Users() {
     const [users, setUsers] = useState([])
 
-        useEffect(()=>{
+        useEffect(()=> {
        axios.get('http://localhost:3001')
        .then(result => setUsers(Array.isArray(result.data)? result.data:[]))
        .catch(err => console.log(err))
