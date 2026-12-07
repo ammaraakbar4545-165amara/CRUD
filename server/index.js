@@ -41,7 +41,8 @@ app.post("/createUser", (req, res) => {
         .then(users => res.json(users))
         .catch(err => res.json(err))
 })
+const PORT = process.env.PORT || 3001;
 
-app.listen(3001, () => {
-    console.log("Server is Running")
-})
+app.listen(PORT, () => {
+  console.log(`Server is running on port ${PORT}`);
+});
