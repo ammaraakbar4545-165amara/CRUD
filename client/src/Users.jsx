@@ -8,12 +8,12 @@ function Users() {
     const [users, setUsers] = useState([])
 
         useEffect(()=> {
-       axios.get('https://crud-pth-hazel.vercel.app')
+       axios.get('https://crud-phi-hazel.vercel.app')
        .then(result => setUsers(Array.isArray(result.data)? result.data:[]))
        .catch(err => console.log(err))
         }, [])
 const handleDelete = (id) => {
-    axios.delete('https://crud-pth-hazel.vercel.app/deleteUser/'+id)
+    axios.delete('https://crud-phi-hazel.vercel.app/deleteUser/'+id)
     .then(res => {console.log(res)
         window.location.reload()})
     .catch(err => console.log(err))

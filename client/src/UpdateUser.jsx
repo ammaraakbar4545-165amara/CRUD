@@ -10,7 +10,7 @@ function UpdateUser () {
     const navigate = useNavigate()
      
     useEffect(()=> {
-        axios.get('https://crud-pth-hazel.vercel.app/getUser/'+id)
+        axios.get('https://crud-phi-hazel.vercel.app/getUser/'+id)
         .then(result => {console.log(result)
             setName(result.data.name)
             setEmail(result.data.email)
@@ -22,7 +22,7 @@ function UpdateUser () {
 
 const Update = (e) => {
     e.preventDefault();
-    axios.put("https://crud-pth-hazel.vercel.app/updateUser/"+id, {name, email, age})
+    axios.put("https://crud-phi-hazel.vercel.app/updateUser/"+id, {name, email, age})
         .then(result => {
             console.log(result)
              navigate("/")
